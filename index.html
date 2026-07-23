@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entry Gate</title>
+    <style>
+
+        body {
+            background-color: #050505;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        
+        .gate-container {
+            position: relative;
+        }
+
+        img {
+            max-width: 90vw;
+            max-height: 90vh;
+            border: 1px solid #1a1a1a;
+            box-shadow: 0 0 30px rgba(85, 0, 0, 0.4); 
+            border-radius: 5px;
+        }
+
+ 
+        .system-msg {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gate-container">
+
+        <img src="real_gate.jpg" alt="Dungeon Gate">
+    </div>
+
+    <script>
+        console.log("%c[System Message]", "color: #ff0000; font-weight: bold; font-size: 16px;");
+        console.log("%cThe gate is closed. But what lies within the pixels?", "color: #555;");
+    </script>
+
+</body>
+</html>
